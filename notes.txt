@@ -1,0 +1,13 @@
+🔑 Login Credentials:
+  Admin:
+    Username: admin | Password: admin123
+  Managers:
+    Username: manager1 | Password: manager123
+    Username: manager2 | Password: manager123
+  Delivery Crew:
+    Username: delivery1 | Password: delivery123
+    Username: delivery2 | Password: delivery123
+  Customers:
+    Username: customer1 | Password: customer123
+    Username: customer2 | Password: customer123
+    Username: customer3 | Password: customer123
