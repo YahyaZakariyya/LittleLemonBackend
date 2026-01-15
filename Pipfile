@@ -11,6 +11,10 @@ django-extensions = "*"
 djoser = "*"
 djangorestframework-simplejwt = "*"
 django-filter = "*"
+django-environ = "*"
+gunicorn = "*"
+mysqlclient = "*"
+django-redis = "*"
 
 [dev-packages]
 
